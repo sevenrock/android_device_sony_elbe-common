@@ -149,7 +149,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.demura-service \
     vendor.qti.hardware.display.snapalloc-impl
 
-DISPLAY_HAL_DIR := hardware/qcom-caf/sm8750/display
+DISPLAY_HAL_DIR := hardware/qcom-caf/sm8450-6.6/display
 
 PRODUCT_COPY_FILES += \
     $(DISPLAY_HAL_DIR)/core/snapalloc/resources/camera_alignments.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/camera_alignments.json \
